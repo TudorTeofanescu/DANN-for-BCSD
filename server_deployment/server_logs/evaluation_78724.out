@@ -1,0 +1,89 @@
+
+============================================================
+EVALUATING BASELINE MODEL
+============================================================
+Device: cuda
+Vocabulary size: 787
+Loaded checkpoint from ../../checkpoints_baseline/checkpoint_best.pt
+Loading functions from ../../dataset_splits/test.jsonl...
+Loaded 411639 functions
+Found 25738 function groups with multiple optimization levels
+Computing embeddings for 411639 functions in 6432 batches...
+  Batch 643/6432 (10.0%)
+  Batch 1286/6432 (20.0%)
+  Batch 1929/6432 (30.0%)
+  Batch 2572/6432 (40.0%)
+  Batch 3215/6432 (50.0%)
+  Batch 3858/6432 (60.0%)
+  Batch 4501/6432 (70.0%)
+  Batch 5144/6432 (80.0%)
+  Batch 5787/6432 (90.0%)
+  Batch 6430/6432 (100.0%)
+  Batch 6432/6432 (100.0%)
+Computed embeddings: (411639, 256)
+Evaluating Recall@k on 25738 function groups...
+  Evaluated 2573/25738 groups (10.0%)
+  Evaluated 5146/25738 groups (20.0%)
+  Evaluated 7719/25738 groups (30.0%)
+  Evaluated 10292/25738 groups (40.0%)
+  Evaluated 12865/25738 groups (50.0%)
+  Evaluated 15438/25738 groups (60.0%)
+  Evaluated 18011/25738 groups (70.0%)
+  Evaluated 20584/25738 groups (80.0%)
+  Evaluated 23157/25738 groups (90.0%)
+  Evaluated 25730/25738 groups (100.0%)
+  Evaluated 25738/25738 groups (100.0%)
+
+==================================================
+RECALL@k RESULTS
+==================================================
+Recall@1: 0.5643 (56.43%)
+Recall@5: 0.6485 (64.85%)
+Recall@10: 0.6846 (68.46%)
+Recall@20: 0.7224 (72.24%)
+==================================================
+
+============================================================
+EVALUATING ADVERSARIAL MODEL (checkpoint_latest.pt)
+============================================================
+Device: cuda
+Vocabulary size: 787
+Loaded checkpoint from ../../checkpoints_adversarial/checkpoint_latest.pt
+Loading functions from ../../dataset_splits/test.jsonl...
+Loaded 411639 functions
+Found 25738 function groups with multiple optimization levels
+Computing embeddings for 411639 functions in 6432 batches...
+  Batch 643/6432 (10.0%)
+  Batch 1286/6432 (20.0%)
+  Batch 1929/6432 (30.0%)
+  Batch 2572/6432 (40.0%)
+  Batch 3215/6432 (50.0%)
+  Batch 3858/6432 (60.0%)
+  Batch 4501/6432 (70.0%)
+  Batch 5144/6432 (80.0%)
+  Batch 5787/6432 (90.0%)
+  Batch 6430/6432 (100.0%)
+  Batch 6432/6432 (100.0%)
+Computed embeddings: (411639, 256)
+Evaluating Recall@k on 25738 function groups...
+  Evaluated 2573/25738 groups (10.0%)
+  Evaluated 5146/25738 groups (20.0%)
+  Evaluated 7719/25738 groups (30.0%)
+  Evaluated 10292/25738 groups (40.0%)
+  Evaluated 12865/25738 groups (50.0%)
+  Evaluated 15438/25738 groups (60.0%)
+  Evaluated 18011/25738 groups (70.0%)
+  Evaluated 20584/25738 groups (80.0%)
+  Evaluated 23157/25738 groups (90.0%)
+  Evaluated 25730/25738 groups (100.0%)
+  Evaluated 25738/25738 groups (100.0%)
+
+==================================================
+RECALL@k RESULTS
+==================================================
+Recall@1: 0.5585 (55.85%)
+Recall@5: 0.6424 (64.24%)
+Recall@10: 0.6786 (67.86%)
+Recall@20: 0.7183 (71.83%)
+==================================================
+Evaluation completed at Mon Feb  9 08:37:05 CET 2026

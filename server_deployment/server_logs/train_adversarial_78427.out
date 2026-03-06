@@ -1,0 +1,246 @@
+======================================================================
+Starting Domain-Adversarial Training Script
+Time: 2026-02-06 11:57:44
+======================================================================
+Device: cuda
+GPU: NVIDIA GeForce RTX 2060 SUPER
+
+Verifying paths...
+  Train: ../../dataset_splits/train.jsonl [OK]
+  Val: ../../dataset_splits/val.jsonl [OK]
+  Vocab: ../../vocabulary_normalized/vocab.json [OK]
+  Pretrained: ../../checkpoints_baseline/checkpoint_best.pt [OK]
+
+Loading vocabulary...
+Vocabulary size: 787
+
+Creating data loaders...
+Indexing ../../dataset_splits/train.jsonl...
+✓ Indexed 2438133 functions (lazy loading)
+Indexing ../../dataset_splits/val.jsonl...
+✓ Indexed 519124 functions (lazy loading)
+Train batches: 76192
+Val batches: 16223
+
+Creating model...
+Loaded baseline weights from ../../checkpoints_baseline/checkpoint_best.pt
+Model parameters: 3,662,487
+
+Initializing trainer...
+
+Starting training loop...
+======================================================================
+[2026-02-06 11:58:43] ======================================================================
+[2026-02-06 11:58:43] DOMAIN-ADVERSARIAL TRAINING
+[2026-02-06 11:58:43] ======================================================================
+[2026-02-06 11:58:43] Device: cuda
+[2026-02-06 11:58:43] GPU: NVIDIA GeForce RTX 2060 SUPER
+[2026-02-06 11:58:43] GPU Memory: 8.1 GB
+[2026-02-06 11:58:43] Model parameters: 3,662,487
+[2026-02-06 11:58:43] Training batches: 76192
+[2026-02-06 11:58:43] Validation batches: 16223
+[2026-02-06 11:58:43] Epochs: 5
+[2026-02-06 11:58:43] Progress logging interval: 30 minutes
+[2026-02-06 11:58:43] ======================================================================
+[2026-02-06 11:58:43] Epoch 1/5 started | λ=0.100 | Elapsed=0:00:00
+[2026-02-06 12:28:43]   [Progress] Epoch 1 | Batch 4737/76192 (6.2%) | MLM=0.1938 Domain=1.9171 Acc=13.10% | Elapsed=0:30:00
+[2026-02-06 12:58:43]   [Progress] Epoch 1 | Batch 9499/76192 (12.5%) | MLM=0.1902 Domain=1.4149 Acc=26.17% | Elapsed=1:00:00
+[2026-02-06 13:28:43]   [Progress] Epoch 1 | Batch 14265/76192 (18.7%) | MLM=0.1881 Domain=1.3928 Acc=31.80% | Elapsed=1:30:00
+[2026-02-06 13:58:43]   [Progress] Epoch 1 | Batch 19032/76192 (25.0%) | MLM=0.1868 Domain=1.3830 Acc=31.99% | Elapsed=2:00:00
+[2026-02-06 14:28:43]   [Progress] Epoch 1 | Batch 23797/76192 (31.2%) | MLM=0.1866 Domain=1.3791 Acc=32.30% | Elapsed=2:30:00
+[2026-02-06 14:58:43]   [Progress] Epoch 1 | Batch 28560/76192 (37.5%) | MLM=0.1853 Domain=1.3763 Acc=32.51% | Elapsed=3:00:00
+[2026-02-06 15:28:44]   [Progress] Epoch 1 | Batch 33326/76192 (43.7%) | MLM=0.1835 Domain=1.3756 Acc=32.81% | Elapsed=3:30:01
+[2026-02-06 15:58:44]   [Progress] Epoch 1 | Batch 38092/76192 (50.0%) | MLM=0.1850 Domain=1.3763 Acc=32.49% | Elapsed=4:00:01
+[2026-02-06 16:28:44]   [Progress] Epoch 1 | Batch 42855/76192 (56.2%) | MLM=0.1845 Domain=1.3747 Acc=32.53% | Elapsed=4:30:01
+[2026-02-06 16:58:45]   [Progress] Epoch 1 | Batch 47621/76192 (62.5%) | MLM=0.1839 Domain=1.3792 Acc=32.51% | Elapsed=5:00:02
+[2026-02-06 17:28:45]   [Progress] Epoch 1 | Batch 52387/76192 (68.8%) | MLM=0.1835 Domain=1.3738 Acc=32.79% | Elapsed=5:30:02
+[2026-02-06 17:58:45]   [Progress] Epoch 1 | Batch 57150/76192 (75.0%) | MLM=0.1849 Domain=1.3748 Acc=32.62% | Elapsed=6:00:02
+[2026-02-06 18:28:45]   [Progress] Epoch 1 | Batch 61914/76192 (81.3%) | MLM=0.1826 Domain=1.3736 Acc=32.62% | Elapsed=6:30:02
+[2026-02-06 18:58:45]   [Progress] Epoch 1 | Batch 66677/76192 (87.5%) | MLM=0.1825 Domain=1.3768 Acc=32.48% | Elapsed=7:00:02
+[2026-02-06 19:28:45]   [Progress] Epoch 1 | Batch 71441/76192 (93.8%) | MLM=0.1829 Domain=1.3755 Acc=32.59% | Elapsed=7:30:02
+[2026-02-06 19:58:41] Epoch 1/5 training complete | Starting validation...
+[2026-02-06 20:07:48]   Saved checkpoint to ../../checkpoints_adversarial/checkpoint_latest.pt
+[2026-02-06 20:07:49]   NEW BEST! Saved to ../../checkpoints_adversarial/checkpoint_best.pt
+[2026-02-06 20:07:49] Epoch 1/5 - Train MLM: 0.1854, Domain: 1.4134, Val MLM: 0.2705, Domain: 1.4143, Domain Acc: 26.83%, Time: 29344.5s, Best: True
+[2026-02-06 20:07:49] ----------------------------------------------------------------------
+[2026-02-06 20:07:49] Epoch 1/5 COMPLETE | λ=0.100 | Time=29344.5s (489.1min)
+[2026-02-06 20:07:49]   Train: MLM=0.1854 Domain=1.4134 Acc=30.87%
+[2026-02-06 20:07:49]   Val:   MLM=0.2705 Domain=1.4143 Acc=26.83%
+[2026-02-06 20:07:49]   Total elapsed: 8:09:05 | Best val loss: 1.6849
+[2026-02-06 20:07:49] ----------------------------------------------------------------------
+[2026-02-06 20:07:49] Epoch 2/5 started | λ=0.300 | Elapsed=8:09:05
+[2026-02-06 20:37:49]   [Progress] Epoch 2 | Batch 4764/76192 (6.3%) | MLM=0.1835 Domain=1.3789 Acc=32.47% | Elapsed=8:39:06
+[2026-02-06 21:07:49]   [Progress] Epoch 2 | Batch 9531/76192 (12.5%) | MLM=0.1837 Domain=1.3754 Acc=32.64% | Elapsed=9:09:06
+[2026-02-06 21:37:49]   [Progress] Epoch 2 | Batch 14296/76192 (18.8%) | MLM=0.1840 Domain=1.3755 Acc=32.53% | Elapsed=9:39:06
+[2026-02-06 22:07:49]   [Progress] Epoch 2 | Batch 19059/76192 (25.0%) | MLM=0.1827 Domain=1.3748 Acc=32.76% | Elapsed=10:09:06
+[2026-02-06 22:37:50]   [Progress] Epoch 2 | Batch 23819/76192 (31.3%) | MLM=0.1832 Domain=1.3767 Acc=32.50% | Elapsed=10:39:06
+[2026-02-06 23:07:50]   [Progress] Epoch 2 | Batch 28582/76192 (37.5%) | MLM=0.1816 Domain=1.3753 Acc=32.64% | Elapsed=11:09:06
+[2026-02-06 23:37:50]   [Progress] Epoch 2 | Batch 33345/76192 (43.8%) | MLM=0.1848 Domain=1.3774 Acc=32.68% | Elapsed=11:39:07
+[2026-02-07 00:07:50]   [Progress] Epoch 2 | Batch 38109/76192 (50.0%) | MLM=0.1825 Domain=1.3765 Acc=32.66% | Elapsed=12:09:07
+[2026-02-07 00:37:50]   [Progress] Epoch 2 | Batch 42873/76192 (56.3%) | MLM=0.1822 Domain=1.3748 Acc=32.55% | Elapsed=12:39:07
+[2026-02-07 01:07:50]   [Progress] Epoch 2 | Batch 47637/76192 (62.5%) | MLM=0.1831 Domain=1.3757 Acc=32.62% | Elapsed=13:09:07
+[2026-02-07 01:37:50]   [Progress] Epoch 2 | Batch 52403/76192 (68.8%) | MLM=0.1816 Domain=1.3753 Acc=32.61% | Elapsed=13:39:07
+[2026-02-07 02:07:50]   [Progress] Epoch 2 | Batch 57169/76192 (75.0%) | MLM=0.1823 Domain=1.3742 Acc=32.79% | Elapsed=14:09:07
+[2026-02-07 02:37:50]   [Progress] Epoch 2 | Batch 61931/76192 (81.3%) | MLM=0.1832 Domain=1.3750 Acc=32.53% | Elapsed=14:39:07
+[2026-02-07 03:07:51]   [Progress] Epoch 2 | Batch 66694/76192 (87.5%) | MLM=0.1808 Domain=1.3757 Acc=32.57% | Elapsed=15:09:07
+[2026-02-07 03:37:51]   [Progress] Epoch 2 | Batch 71458/76192 (93.8%) | MLM=0.1815 Domain=1.3755 Acc=32.61% | Elapsed=15:39:08
+[2026-02-07 04:07:40] Epoch 2/5 training complete | Starting validation...
+[2026-02-07 04:16:50]   Saved checkpoint to ../../checkpoints_adversarial/checkpoint_latest.pt
+[2026-02-07 04:16:50]   NEW BEST! Saved to ../../checkpoints_adversarial/checkpoint_best.pt
+[2026-02-07 04:16:50] Epoch 2/5 - Train MLM: 0.1827, Domain: 1.3758, Val MLM: 0.2729, Domain: 1.3941, Domain Acc: 26.83%, Time: 29340.7s, Best: True
+[2026-02-07 04:16:50] ----------------------------------------------------------------------
+[2026-02-07 04:16:50] Epoch 2/5 COMPLETE | λ=0.300 | Time=29340.7s (489.0min)
+[2026-02-07 04:16:50]   Train: MLM=0.1827 Domain=1.3758 Acc=32.60%
+[2026-02-07 04:16:50]   Val:   MLM=0.2729 Domain=1.3941 Acc=26.83%
+[2026-02-07 04:16:50]   Total elapsed: 16:18:07 | Best val loss: 1.6671
+[2026-02-07 04:16:50] ----------------------------------------------------------------------
+[2026-02-07 04:16:50] Epoch 3/5 started | λ=0.500 | Elapsed=16:18:07
+[2026-02-07 04:46:50]   [Progress] Epoch 3 | Batch 4766/76192 (6.3%) | MLM=0.1803 Domain=1.3773 Acc=32.57% | Elapsed=16:48:07
+[2026-02-07 05:16:50]   [Progress] Epoch 3 | Batch 9530/76192 (12.5%) | MLM=0.1814 Domain=1.3756 Acc=32.55% | Elapsed=17:18:07
+[2026-02-07 05:46:51]   [Progress] Epoch 3 | Batch 14293/76192 (18.8%) | MLM=0.1831 Domain=1.3793 Acc=32.48% | Elapsed=17:48:07
+[2026-02-07 06:16:51]   [Progress] Epoch 3 | Batch 19055/76192 (25.0%) | MLM=0.1834 Domain=1.3761 Acc=32.45% | Elapsed=18:18:08
+[2026-02-07 06:46:51]   [Progress] Epoch 3 | Batch 23818/76192 (31.3%) | MLM=0.1836 Domain=1.3756 Acc=32.75% | Elapsed=18:48:08
+[2026-02-07 07:16:51]   [Progress] Epoch 3 | Batch 28581/76192 (37.5%) | MLM=0.1806 Domain=1.3755 Acc=32.58% | Elapsed=19:18:08
+[2026-02-07 07:46:51]   [Progress] Epoch 3 | Batch 33346/76192 (43.8%) | MLM=0.1810 Domain=1.3757 Acc=32.67% | Elapsed=19:48:08
+[2026-02-07 08:16:51]   [Progress] Epoch 3 | Batch 38110/76192 (50.0%) | MLM=0.1808 Domain=1.3753 Acc=32.57% | Elapsed=20:18:08
+[2026-02-07 08:46:52]   [Progress] Epoch 3 | Batch 42874/76192 (56.3%) | MLM=0.1809 Domain=1.3758 Acc=32.65% | Elapsed=20:48:09
+[2026-02-07 09:16:52]   [Progress] Epoch 3 | Batch 47637/76192 (62.5%) | MLM=0.1809 Domain=1.3760 Acc=32.56% | Elapsed=21:18:09
+[2026-02-07 09:46:52]   [Progress] Epoch 3 | Batch 52402/76192 (68.8%) | MLM=0.1807 Domain=1.3761 Acc=32.58% | Elapsed=21:48:09
+[2026-02-07 10:16:52]   [Progress] Epoch 3 | Batch 57167/76192 (75.0%) | MLM=0.1822 Domain=1.3748 Acc=32.78% | Elapsed=22:18:09
+[2026-02-07 10:46:53]   [Progress] Epoch 3 | Batch 61932/76192 (81.3%) | MLM=0.1812 Domain=1.3756 Acc=32.75% | Elapsed=22:48:09
+[2026-02-07 11:16:53]   [Progress] Epoch 3 | Batch 66694/76192 (87.5%) | MLM=0.1790 Domain=1.3759 Acc=32.55% | Elapsed=23:18:09
+[2026-02-07 11:46:53]   [Progress] Epoch 3 | Batch 71459/76192 (93.8%) | MLM=0.1802 Domain=1.3774 Acc=32.42% | Elapsed=23:48:10
+[2026-02-07 12:16:42] Epoch 3/5 training complete | Starting validation...
+[2026-02-07 12:25:50]   Saved checkpoint to ../../checkpoints_adversarial/checkpoint_latest.pt
+[2026-02-07 12:25:50]   NEW BEST! Saved to ../../checkpoints_adversarial/checkpoint_best.pt
+[2026-02-07 12:25:50] Epoch 3/5 - Train MLM: 0.1813, Domain: 1.3761, Val MLM: 0.2683, Domain: 1.3976, Domain Acc: 26.83%, Time: 29339.1s, Best: True
+[2026-02-07 12:25:50] ----------------------------------------------------------------------
+[2026-02-07 12:25:50] Epoch 3/5 COMPLETE | λ=0.500 | Time=29339.1s (489.0min)
+[2026-02-07 12:25:50]   Train: MLM=0.1813 Domain=1.3761 Acc=32.60%
+[2026-02-07 12:25:50]   Val:   MLM=0.2683 Domain=1.3976 Acc=26.83%
+[2026-02-07 12:25:50]   Total elapsed: 24:27:07 | Best val loss: 1.6660
+[2026-02-07 12:25:50] ----------------------------------------------------------------------
+[2026-02-07 12:25:50] Epoch 4/5 started | λ=0.700 | Elapsed=24:27:07
+[2026-02-07 12:55:50]   [Progress] Epoch 4 | Batch 4764/76192 (6.3%) | MLM=0.1807 Domain=1.3756 Acc=32.55% | Elapsed=24:57:07
+[2026-02-07 13:25:50]   [Progress] Epoch 4 | Batch 9530/76192 (12.5%) | MLM=0.1793 Domain=1.3773 Acc=32.79% | Elapsed=25:27:07
+[2026-02-07 13:55:51]   [Progress] Epoch 4 | Batch 14294/76192 (18.8%) | MLM=0.1810 Domain=1.3743 Acc=32.66% | Elapsed=25:57:08
+[2026-02-07 14:25:51]   [Progress] Epoch 4 | Batch 19056/76192 (25.0%) | MLM=0.1802 Domain=1.3756 Acc=32.50% | Elapsed=26:27:08
+[2026-02-07 14:55:51]   [Progress] Epoch 4 | Batch 23819/76192 (31.3%) | MLM=0.1807 Domain=1.3773 Acc=32.67% | Elapsed=26:57:08
+[2026-02-07 15:25:51]   [Progress] Epoch 4 | Batch 28583/76192 (37.5%) | MLM=0.1813 Domain=1.3768 Acc=32.80% | Elapsed=27:27:08
+[2026-02-07 15:55:51]   [Progress] Epoch 4 | Batch 33347/76192 (43.8%) | MLM=0.1817 Domain=1.3780 Acc=32.59% | Elapsed=27:57:08
+[2026-02-07 16:25:52]   [Progress] Epoch 4 | Batch 38110/76192 (50.0%) | MLM=0.1820 Domain=1.3779 Acc=32.65% | Elapsed=28:27:08
+[2026-02-07 16:55:52]   [Progress] Epoch 4 | Batch 42874/76192 (56.3%) | MLM=0.1820 Domain=1.3778 Acc=32.24% | Elapsed=28:57:09
+[2026-02-07 17:25:52]   [Progress] Epoch 4 | Batch 47640/76192 (62.5%) | MLM=0.1812 Domain=1.3765 Acc=32.37% | Elapsed=29:27:09
+[2026-02-07 17:55:52]   [Progress] Epoch 4 | Batch 52407/76192 (68.8%) | MLM=0.1820 Domain=1.3791 Acc=32.72% | Elapsed=29:57:09
+[2026-02-07 18:25:52]   [Progress] Epoch 4 | Batch 57170/76192 (75.0%) | MLM=0.1821 Domain=1.3786 Acc=32.45% | Elapsed=30:27:09
+[2026-02-07 18:55:53]   [Progress] Epoch 4 | Batch 61938/76192 (81.3%) | MLM=0.1815 Domain=1.3762 Acc=32.65% | Elapsed=30:57:09
+[2026-02-07 19:25:53]   [Progress] Epoch 4 | Batch 66703/76192 (87.5%) | MLM=0.1808 Domain=1.3760 Acc=32.74% | Elapsed=31:27:10
+[2026-02-07 19:55:53]   [Progress] Epoch 4 | Batch 71467/76192 (93.8%) | MLM=0.1814 Domain=1.3764 Acc=32.71% | Elapsed=31:57:10
+[2026-02-07 20:25:39] Epoch 4/5 training complete | Starting validation...
+[2026-02-07 20:34:49]   Saved checkpoint to ../../checkpoints_adversarial/checkpoint_latest.pt
+[2026-02-07 20:34:49] Epoch 4/5 - Train MLM: 0.1811, Domain: 1.3769, Val MLM: 0.2703, Domain: 1.4021, Domain Acc: 26.83%, Time: 29338.4s, Best: False
+[2026-02-07 20:34:49] ----------------------------------------------------------------------
+[2026-02-07 20:34:49] Epoch 4/5 COMPLETE | λ=0.700 | Time=29338.4s (489.0min)
+[2026-02-07 20:34:49]   Train: MLM=0.1811 Domain=1.3769 Acc=32.60%
+[2026-02-07 20:34:49]   Val:   MLM=0.2703 Domain=1.4021 Acc=26.83%
+[2026-02-07 20:34:49]   Total elapsed: 32:36:06 | Best val loss: 1.6660
+[2026-02-07 20:34:49] ----------------------------------------------------------------------
+[2026-02-07 20:34:49] Epoch 5/5 started | λ=0.900 | Elapsed=32:36:06
+[2026-02-07 21:04:49]   [Progress] Epoch 5 | Batch 4762/76192 (6.2%) | MLM=0.1805 Domain=1.3767 Acc=32.51% | Elapsed=33:06:06
+[2026-02-07 21:34:50]   [Progress] Epoch 5 | Batch 9527/76192 (12.5%) | MLM=0.1799 Domain=1.3751 Acc=32.58% | Elapsed=33:36:06
+[2026-02-07 22:04:50]   [Progress] Epoch 5 | Batch 14291/76192 (18.8%) | MLM=0.1809 Domain=1.3779 Acc=32.60% | Elapsed=34:06:07
+[2026-02-07 22:34:50]   [Progress] Epoch 5 | Batch 19054/76192 (25.0%) | MLM=0.1816 Domain=1.3775 Acc=32.66% | Elapsed=34:36:07
+[2026-02-07 23:04:50]   [Progress] Epoch 5 | Batch 23818/76192 (31.3%) | MLM=0.1813 Domain=1.3793 Acc=32.50% | Elapsed=35:06:07
+[2026-02-07 23:34:50]   [Progress] Epoch 5 | Batch 28583/76192 (37.5%) | MLM=0.1814 Domain=1.3777 Acc=32.60% | Elapsed=35:36:07
+[2026-02-08 00:04:50]   [Progress] Epoch 5 | Batch 33347/76192 (43.8%) | MLM=0.1807 Domain=1.3799 Acc=32.79% | Elapsed=36:06:07
+[2026-02-08 00:34:50]   [Progress] Epoch 5 | Batch 38112/76192 (50.0%) | MLM=0.1817 Domain=1.3789 Acc=32.46% | Elapsed=36:36:07
+[2026-02-08 01:04:51]   [Progress] Epoch 5 | Batch 42877/76192 (56.3%) | MLM=0.1817 Domain=1.3787 Acc=32.44% | Elapsed=37:06:07
+[2026-02-08 01:34:51]   [Progress] Epoch 5 | Batch 47640/76192 (62.5%) | MLM=0.1820 Domain=1.3748 Acc=32.80% | Elapsed=37:36:08
+[2026-02-08 02:04:51]   [Progress] Epoch 5 | Batch 52405/76192 (68.8%) | MLM=0.1819 Domain=1.3802 Acc=32.59% | Elapsed=38:06:08
+[2026-02-08 02:34:51]   [Progress] Epoch 5 | Batch 57167/76192 (75.0%) | MLM=0.1823 Domain=1.3773 Acc=32.66% | Elapsed=38:36:08
+[2026-02-08 03:04:52]   [Progress] Epoch 5 | Batch 61929/76192 (81.3%) | MLM=0.1821 Domain=1.3781 Acc=32.48% | Elapsed=39:06:08
+[2026-02-08 03:34:52]   [Progress] Epoch 5 | Batch 66686/76192 (87.5%) | MLM=0.1815 Domain=1.3764 Acc=32.81% | Elapsed=39:36:09
+[2026-02-08 04:04:52]   [Progress] Epoch 5 | Batch 71446/76192 (93.8%) | MLM=0.1808 Domain=1.3783 Acc=32.56% | Elapsed=40:06:09
+[2026-02-08 04:34:44] Epoch 5/5 training complete | Starting validation...
+======================================================================
+Resuming Domain-Adversarial Training from Checkpoint
+Time: 2026-02-08 11:11:45
+======================================================================
+Device: cuda
+GPU: NVIDIA GeForce RTX 2060 SUPER
+
+Verifying paths...
+  Train: ../../dataset_splits/train.jsonl [OK]
+  Val: ../../dataset_splits/val.jsonl [OK]
+  Vocab: ../../vocabulary_normalized/vocab.json [OK]
+  Checkpoint: ../../checkpoints_adversarial/checkpoint_latest.pt [OK]
+
+Loading vocabulary...
+Vocabulary size: 787
+
+Creating data loaders...
+Indexing ../../dataset_splits/train.jsonl...
+✓ Indexed 2438133 functions (lazy loading)
+Indexing ../../dataset_splits/val.jsonl...
+✓ Indexed 519124 functions (lazy loading)
+Train batches: 76192
+Val batches: 16223
+
+Creating model...
+Model parameters: 3,662,487
+
+Loading checkpoint from ../../checkpoints_adversarial/checkpoint_latest.pt...
+Resuming from epoch 4/5
+Best validation loss so far: 1.6660
+
+Initializing trainer...
+
+Starting resumed training loop...
+======================================================================
+[2026-02-08 11:12:43] ======================================================================
+[2026-02-08 11:12:43] RESUMING DOMAIN-ADVERSARIAL TRAINING
+[2026-02-08 11:12:43] ======================================================================
+[2026-02-08 11:12:43] Device: cuda
+[2026-02-08 11:12:43] GPU: NVIDIA GeForce RTX 2060 SUPER
+[2026-02-08 11:12:43] GPU Memory: 8.2 GB
+[2026-02-08 11:12:43] Model parameters: 3,662,487
+[2026-02-08 11:12:43] Training batches: 76192
+[2026-02-08 11:12:43] Validation batches: 16223
+[2026-02-08 11:12:43] Resuming from epoch: 4/5
+[2026-02-08 11:12:43] Best val loss: 1.6660
+[2026-02-08 11:12:43] Progress logging interval: 30 minutes
+[2026-02-08 11:12:43] ======================================================================
+[2026-02-08 11:12:43] Epoch 5/5 started | λ=1.000 | Elapsed=0:00:00
+[2026-02-08 11:42:43]   [Progress] Epoch 5 | Batch 4704/76192 (6.2%) | MLM=0.1809 Domain=1.3797 Acc=32.60% | Elapsed=0:30:00
+[2026-02-08 12:12:43]   [Progress] Epoch 5 | Batch 9414/76192 (12.4%) | MLM=0.1822 Domain=1.3775 Acc=32.54% | Elapsed=1:00:00
+[2026-02-08 12:42:43]   [Progress] Epoch 5 | Batch 14121/76192 (18.5%) | MLM=0.1813 Domain=1.3790 Acc=32.41% | Elapsed=1:30:00
+[2026-02-08 13:12:44]   [Progress] Epoch 5 | Batch 18829/76192 (24.7%) | MLM=0.1812 Domain=1.3766 Acc=32.55% | Elapsed=2:00:00
+[2026-02-08 13:42:44]   [Progress] Epoch 5 | Batch 23540/76192 (30.9%) | MLM=0.1831 Domain=1.3759 Acc=32.76% | Elapsed=2:30:00
+[2026-02-08 14:12:44]   [Progress] Epoch 5 | Batch 28248/76192 (37.1%) | MLM=0.1823 Domain=1.3784 Acc=32.59% | Elapsed=3:00:01
+[2026-02-08 14:42:44]   [Progress] Epoch 5 | Batch 32958/76192 (43.3%) | MLM=0.1814 Domain=1.3768 Acc=32.57% | Elapsed=3:30:01
+[2026-02-08 15:12:44]   [Progress] Epoch 5 | Batch 37666/76192 (49.4%) | MLM=0.1829 Domain=1.3766 Acc=32.64% | Elapsed=4:00:01
+[2026-02-08 15:42:44]   [Progress] Epoch 5 | Batch 42375/76192 (55.6%) | MLM=0.1810 Domain=1.3755 Acc=32.60% | Elapsed=4:30:01
+[2026-02-08 16:12:45]   [Progress] Epoch 5 | Batch 47086/76192 (61.8%) | MLM=0.1806 Domain=1.3773 Acc=32.67% | Elapsed=5:00:01
+[2026-02-08 16:42:45]   [Progress] Epoch 5 | Batch 51795/76192 (68.0%) | MLM=0.1819 Domain=1.3803 Acc=32.63% | Elapsed=5:30:02
+[2026-02-08 17:12:45]   [Progress] Epoch 5 | Batch 56502/76192 (74.2%) | MLM=0.1824 Domain=1.3772 Acc=32.75% | Elapsed=6:00:02
+[2026-02-08 17:42:45]   [Progress] Epoch 5 | Batch 61209/76192 (80.3%) | MLM=0.1824 Domain=1.3763 Acc=32.49% | Elapsed=6:30:02
+[2026-02-08 18:12:45]   [Progress] Epoch 5 | Batch 65916/76192 (86.5%) | MLM=0.1822 Domain=1.3752 Acc=32.59% | Elapsed=7:00:02
+[2026-02-08 18:42:45]   [Progress] Epoch 5 | Batch 70625/76192 (92.7%) | MLM=0.1804 Domain=1.3773 Acc=32.67% | Elapsed=7:30:02
+[2026-02-08 19:12:45]   [Progress] Epoch 5 | Batch 75331/76192 (98.9%) | MLM=0.1815 Domain=1.3781 Acc=32.51% | Elapsed=8:00:02
+[2026-02-08 19:18:14] Epoch 5/5 training complete | Starting validation...
+[2026-02-08 19:27:24]   Saved checkpoint to ../../checkpoints_adversarial/checkpoint_latest.pt
+[2026-02-08 19:27:25]   NEW BEST! Saved to ../../checkpoints_adversarial/checkpoint_best.pt
+[2026-02-08 19:27:25] Epoch 5/5 - Train MLM: 0.1817, Domain: 1.3773, Val MLM: 0.2676, Domain: 1.3947, Domain Acc: 26.83%, Time: 29680.7s, Best: True
+[2026-02-08 19:27:25] ----------------------------------------------------------------------
+[2026-02-08 19:27:25] Epoch 5/5 COMPLETE | λ=1.000 | Time=29680.7s (494.7min)
+[2026-02-08 19:27:25]   Train: MLM=0.1817 Domain=1.3773 Acc=32.60%
+[2026-02-08 19:27:25]   Val:   MLM=0.2676 Domain=1.3947 Acc=26.83%
+[2026-02-08 19:27:25]   Total elapsed: 8:14:41 | Best val loss: 0.3096
+[2026-02-08 19:27:25] ----------------------------------------------------------------------
+[2026-02-08 19:27:25] ======================================================================
+[2026-02-08 19:27:25] Training complete!
+[2026-02-08 19:27:25] Total time: 8:14:41
+[2026-02-08 19:27:25] Best val loss: 0.3096
+[2026-02-08 19:27:25] Final domain accuracy: 26.83% (target: ~25% = random)
+[2026-02-08 19:27:25] ======================================================================
+Resumed adversarial training completed successfully at Sun Feb  8 19:27:31 CET 2026

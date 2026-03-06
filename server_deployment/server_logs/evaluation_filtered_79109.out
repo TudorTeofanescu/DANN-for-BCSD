@@ -1,0 +1,240 @@
+============================================================
+FILTERED EVALUATION STARTED AT: Fri Feb 13 10:45:18 CET 2026
+============================================================
+============================================================
+PRE-FLIGHT CHECK: Verifying all required files...
+============================================================
+  [OK]   Vocabulary: ../../vocabulary_normalized/vocab.json (0.0 MB)
+  [OK]   Test data: ../../dataset_splits/test.jsonl (689.7 MB)
+  [OK]   Baseline checkpoint: ../../checkpoints_baseline/checkpoint_best.pt (42.1 MB)
+  [OK]   Adversarial checkpoint: ../../checkpoints_adversarial/checkpoint_latest.pt (42.5 MB)
+
+All files found. Proceeding with evaluation...
+
+
+============================================================
+EVALUATING ADVERSARIAL MODEL (FILTERED)
+============================================================
+Device: cuda
+Vocabulary size: 787
+Loaded checkpoint from ../../checkpoints_adversarial/checkpoint_latest.pt
+Loading functions from ../../dataset_splits/test.jsonl...
+Loaded 411639 functions
+Found 69799 function groups with multiple optimization levels
+Computing embeddings for 411639 functions in 6432 batches...
+  Batch 643/6432 (10.0%)
+  Batch 1286/6432 (20.0%)
+  Batch 1929/6432 (30.0%)
+  Batch 2572/6432 (40.0%)
+  Batch 3215/6432 (50.0%)
+  Batch 3858/6432 (60.0%)
+  Batch 4501/6432 (70.0%)
+  Batch 5144/6432 (80.0%)
+  Batch 5787/6432 (90.0%)
+  Batch 6430/6432 (100.0%)
+  Batch 6432/6432 (100.0%)
+Computed embeddings: (411639, 256)
+Evaluating Recall@k (FILTERED) on 69799 function groups...
+Found 24 unique project+compiler combinations
+Total queries to process: 391444
+
+[1/24] Processing nmap-clang-3.5: 51730 queries, 51916 candidates
+  Batch 10/52 | Overall: 10000/391444 (2.6%)
+  Batch 20/52 | Overall: 20000/391444 (5.1%)
+  Batch 30/52 | Overall: 30000/391444 (7.7%)
+  Batch 40/52 | Overall: 40000/391444 (10.2%)
+  Batch 50/52 | Overall: 50000/391444 (12.8%)
+  Batch 52/52 | Overall: 51730/391444 (13.2%)
+
+[2/24] Processing nmap-clang-5.0: 53316 queries, 53528 candidates
+  Batch 10/54 | Overall: 61730/391444 (15.8%)
+  Batch 20/54 | Overall: 71730/391444 (18.3%)
+  Batch 30/54 | Overall: 81730/391444 (20.9%)
+  Batch 40/54 | Overall: 91730/391444 (23.4%)
+  Batch 50/54 | Overall: 101730/391444 (26.0%)
+  Batch 54/54 | Overall: 105046/391444 (26.8%)
+
+[3/24] Processing nmap-clang-7: 54694 queries, 54897 candidates
+  Batch 11/55 | Overall: 116046/391444 (29.6%)
+  Batch 22/55 | Overall: 127046/391444 (32.5%)
+  Batch 33/55 | Overall: 138046/391444 (35.3%)
+  Batch 44/55 | Overall: 149046/391444 (38.1%)
+  Batch 55/55 | Overall: 159740/391444 (40.8%)
+
+[4/24] Processing nmap-clang-9: 54713 queries, 54916 candidates
+  Batch 11/55 | Overall: 170740/391444 (43.6%)
+  Batch 22/55 | Overall: 181740/391444 (46.4%)
+  Batch 33/55 | Overall: 192740/391444 (49.2%)
+  Batch 44/55 | Overall: 203740/391444 (52.0%)
+  Batch 55/55 | Overall: 214453/391444 (54.8%)
+
+[5/24] Processing nmap-gcc-4.8: 33239 queries, 37419 candidates
+  Batch 6/34 | Overall: 220453/391444 (56.3%)
+  Batch 12/34 | Overall: 226453/391444 (57.9%)
+  Batch 18/34 | Overall: 232453/391444 (59.4%)
+  Batch 24/34 | Overall: 238453/391444 (60.9%)
+  Batch 30/34 | Overall: 244453/391444 (62.4%)
+  Batch 34/34 | Overall: 247692/391444 (63.3%)
+
+[6/24] Processing nmap-gcc-5: 32937 queries, 37384 candidates
+  Batch 6/33 | Overall: 253692/391444 (64.8%)
+  Batch 12/33 | Overall: 259692/391444 (66.3%)
+  Batch 18/33 | Overall: 265692/391444 (67.9%)
+  Batch 24/33 | Overall: 271692/391444 (69.4%)
+  Batch 30/33 | Overall: 277692/391444 (70.9%)
+  Batch 33/33 | Overall: 280629/391444 (71.7%)
+
+[7/24] Processing nmap-gcc-7: 32999 queries, 37894 candidates
+  Batch 6/33 | Overall: 286629/391444 (73.2%)
+  Batch 12/33 | Overall: 292629/391444 (74.8%)
+  Batch 18/33 | Overall: 298629/391444 (76.3%)
+  Batch 24/33 | Overall: 304629/391444 (77.8%)
+  Batch 30/33 | Overall: 310629/391444 (79.4%)
+  Batch 33/33 | Overall: 313628/391444 (80.1%)
+
+[8/24] Processing nmap-gcc-9: 33496 queries, 38533 candidates
+  Batch 6/34 | Overall: 319628/391444 (81.7%)
+  Batch 12/34 | Overall: 325628/391444 (83.2%)
+  Batch 18/34 | Overall: 331628/391444 (84.7%)
+  Batch 24/34 | Overall: 337628/391444 (86.3%)
+  Batch 30/34 | Overall: 343628/391444 (87.8%)
+  Batch 34/34 | Overall: 347124/391444 (88.7%)
+
+[9/24] Processing unrar-clang-3.5: 3588 queries, 3589 candidates
+  Batch 1/4 | Overall: 348124/391444 (88.9%)
+  Batch 2/4 | Overall: 349124/391444 (89.2%)
+  Batch 3/4 | Overall: 350124/391444 (89.4%)
+  Batch 4/4 | Overall: 350712/391444 (89.6%)
+
+[10/24] Processing unrar-clang-5.0: 3588 queries, 3589 candidates
+  Batch 1/4 | Overall: 351712/391444 (89.8%)
+  Batch 2/4 | Overall: 352712/391444 (90.1%)
+  Batch 3/4 | Overall: 353712/391444 (90.4%)
+  Batch 4/4 | Overall: 354300/391444 (90.5%)
+
+[11/24] Processing unrar-clang-7: 3584 queries, 3586 candidates
+  Batch 1/4 | Overall: 355300/391444 (90.8%)
+  Batch 2/4 | Overall: 356300/391444 (91.0%)
+  Batch 3/4 | Overall: 357300/391444 (91.3%)
+  Batch 4/4 | Overall: 357884/391444 (91.4%)
+
+[12/24] Processing unrar-clang-9: 3580 queries, 3583 candidates
+  Batch 1/4 | Overall: 358884/391444 (91.7%)
+  Batch 2/4 | Overall: 359884/391444 (91.9%)
+  Batch 3/4 | Overall: 360884/391444 (92.2%)
+  Batch 4/4 | Overall: 361464/391444 (92.3%)
+
+[13/24] Processing unrar-gcc-4.8: 2840 queries, 3044 candidates
+  Batch 1/3 | Overall: 362464/391444 (92.6%)
+  Batch 2/3 | Overall: 363464/391444 (92.9%)
+  Batch 3/3 | Overall: 364304/391444 (93.1%)
+
+[14/24] Processing unrar-gcc-5: 2819 queries, 3028 candidates
+  Batch 1/3 | Overall: 365304/391444 (93.3%)
+  Batch 2/3 | Overall: 366304/391444 (93.6%)
+  Batch 3/3 | Overall: 367123/391444 (93.8%)
+
+[15/24] Processing unrar-gcc-7: 2818 queries, 3024 candidates
+  Batch 1/3 | Overall: 368123/391444 (94.0%)
+  Batch 2/3 | Overall: 369123/391444 (94.3%)
+  Batch 3/3 | Overall: 369941/391444 (94.5%)
+
+[16/24] Processing unrar-gcc-9: 2932 queries, 3136 candidates
+  Batch 1/3 | Overall: 370941/391444 (94.8%)
+  Batch 2/3 | Overall: 371941/391444 (95.0%)
+  Batch 3/3 | Overall: 372873/391444 (95.3%)
+
+[17/24] Processing zlib-clang-3.5: 2374 queries, 2374 candidates
+  Batch 1/3 | Overall: 373873/391444 (95.5%)
+  Batch 2/3 | Overall: 374873/391444 (95.8%)
+  Batch 3/3 | Overall: 375247/391444 (95.9%)
+
+[18/24] Processing zlib-clang-5.0: 2377 queries, 2377 candidates
+  Batch 1/3 | Overall: 376247/391444 (96.1%)
+  Batch 2/3 | Overall: 377247/391444 (96.4%)
+  Batch 3/3 | Overall: 377624/391444 (96.5%)
+
+[19/24] Processing zlib-clang-7: 2374 queries, 2374 candidates
+  Batch 1/3 | Overall: 378624/391444 (96.7%)
+  Batch 2/3 | Overall: 379624/391444 (97.0%)
+  Batch 3/3 | Overall: 379998/391444 (97.1%)
+
+[20/24] Processing zlib-clang-9: 2374 queries, 2374 candidates
+  Batch 1/3 | Overall: 380998/391444 (97.3%)
+  Batch 2/3 | Overall: 381998/391444 (97.6%)
+  Batch 3/3 | Overall: 382372/391444 (97.7%)
+
+[21/24] Processing zlib-gcc-4.8: 2282 queries, 2282 candidates
+  Batch 1/3 | Overall: 383372/391444 (97.9%)
+  Batch 2/3 | Overall: 384372/391444 (98.2%)
+  Batch 3/3 | Overall: 384654/391444 (98.3%)
+
+[22/24] Processing zlib-gcc-5: 2260 queries, 2261 candidates
+  Batch 1/3 | Overall: 385654/391444 (98.5%)
+  Batch 2/3 | Overall: 386654/391444 (98.8%)
+  Batch 3/3 | Overall: 386914/391444 (98.8%)
+
+[23/24] Processing zlib-gcc-7: 2266 queries, 2267 candidates
+  Batch 1/3 | Overall: 387914/391444 (99.1%)
+  Batch 2/3 | Overall: 388914/391444 (99.4%)
+  Batch 3/3 | Overall: 389180/391444 (99.4%)
+
+[24/24] Processing zlib-gcc-9: 2264 queries, 2264 candidates
+  Batch 1/3 | Overall: 390180/391444 (99.7%)
+  Batch 2/3 | Overall: 391180/391444 (99.9%)
+  Batch 3/3 | Overall: 391444/391444 (100.0%)
+
+Completed evaluation of 391444 queries
+
+====================================================================================================
+PROJECT-COMPILER                         | QUERIES  | R@1      | R@5      | R@10     | NDCG    
+----------------------------------------------------------------------------------------------------
+nmap-clang-3.5                           | 51730    | 0.4943 | 0.5708 | 0.6047 | 0.4713
+nmap-clang-5.0                           | 53316    | 0.4811 | 0.5538 | 0.5887 | 0.4637
+nmap-clang-7                             | 54694    | 0.4725 | 0.5439 | 0.5797 | 0.4577
+nmap-clang-9                             | 54713    | 0.4703 | 0.5474 | 0.5821 | 0.4582
+nmap-gcc-4.8                             | 33239    | 0.5834 | 0.6599 | 0.6881 | 0.4775
+nmap-gcc-5                               | 32937    | 0.5902 | 0.6640 | 0.6908 | 0.4855
+nmap-gcc-7                               | 32999    | 0.5854 | 0.6610 | 0.6878 | 0.4820
+nmap-gcc-9                               | 33496    | 0.5787 | 0.6543 | 0.6827 | 0.4748
+unrar-clang-3.5                          | 3588     | 0.5410 | 0.6123 | 0.6382 | 0.5260
+unrar-clang-5.0                          | 3588     | 0.5348 | 0.6017 | 0.6304 | 0.5231
+unrar-clang-7                            | 3584     | 0.5346 | 0.6038 | 0.6306 | 0.5227
+unrar-clang-9                            | 3580     | 0.5366 | 0.6103 | 0.6355 | 0.5254
+unrar-gcc-4.8                            | 2840     | 0.4324 | 0.5035 | 0.5303 | 0.4276
+unrar-gcc-5                              | 2819     | 0.4534 | 0.5140 | 0.5435 | 0.4385
+unrar-gcc-7                              | 2818     | 0.4422 | 0.5124 | 0.5412 | 0.4347
+unrar-gcc-9                              | 2932     | 0.4270 | 0.5000 | 0.5280 | 0.4282
+zlib-clang-3.5                           | 2374     | 0.7359 | 0.8003 | 0.8206 | 0.6523
+zlib-clang-5.0                           | 2377     | 0.7249 | 0.7880 | 0.8166 | 0.6507
+zlib-clang-7                             | 2374     | 0.7296 | 0.7919 | 0.8176 | 0.6485
+zlib-clang-9                             | 2374     | 0.7283 | 0.7881 | 0.8054 | 0.6503
+zlib-gcc-4.8                             | 2282     | 0.7099 | 0.7826 | 0.8067 | 0.6044
+zlib-gcc-5                               | 2260     | 0.7217 | 0.7650 | 0.7925 | 0.6087
+zlib-gcc-7                               | 2266     | 0.7251 | 0.7816 | 0.8142 | 0.6081
+zlib-gcc-9                               | 2264     | 0.7120 | 0.7606 | 0.7800 | 0.6009
+
+=========================================================================================================
+SUMMARY TABLE: AGGREGATED BY COMPILER
+=========================================================================================================
+COMPILER             | QUERIES  | R@1      | R@5      | R@10     | R@20     | NDCG    
+---------------------------------------------------------------------------------------------------------
+clang-3.5            | 57692    | 0.5071 | 0.5829 | 0.6156 | 0.6528 | 0.4822
+clang-5.0            | 59281    | 0.4941 | 0.5660 | 0.6003 | 0.6376 | 0.4748
+clang-7              | 60652    | 0.4862 | 0.5571 | 0.5920 | 0.6321 | 0.4690
+clang-9              | 60667    | 0.4843 | 0.5605 | 0.5939 | 0.6350 | 0.4697
+gcc-4.8              | 38361    | 0.5797 | 0.6556 | 0.6835 | 0.7092 | 0.4813
+gcc-5                | 38016    | 0.5879 | 0.6589 | 0.6859 | 0.7121 | 0.4893
+gcc-7                | 38083    | 0.5831 | 0.6571 | 0.6845 | 0.7139 | 0.4860
+gcc-9                | 38692    | 0.5750 | 0.6488 | 0.6767 | 0.7061 | 0.4786
+---------------------------------------------------------------------------------------------------------
+OVERALL AVERAGE      | 391444   | 0.5274 | 0.6011 | 0.6325 | 0.6670 | 0.4777
+=========================================================================================================
+
+==================================================
+RECALL@k RESULTS (FILTERED BY PROJECT+COMPILER)
+==================================================
+
+============================================================
+FILTERED EVALUATION COMPLETED AT: Fri Feb 13 11:48:54 CET 2026
+============================================================
